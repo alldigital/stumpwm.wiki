@@ -1,1 +1,47 @@
-Welcome to the stumpwm wiki!
+This is a wiki about the [StumpWm][http://www.nongnu.org/stumpwm/] window
+manager for X. Please join us in saying hello to complete customization!
+
+There is a single mailing list for all manner of discussion related to Stumpwm. Subscribe here: <http://mail.nongnu.org/mailman/listinfo/stumpwm-devel>
+
+There is also the IRC channel #stumpwm on irc.freenode.net for more interactive discussions.
+
+What is Stumpwm?
+----------------
+
+* [[Background]]
+* [[WhatIsLisp]]
+
+Documentation
+-------------
+
+* [[Git]]: Using git with StumpWM
+* [[SetUp]]: How do I get StumpWM running?
+* [[Customize]]: How do I customize StumpWM?
+* [[StartUp]]:  Quick start to use and modify StumpWM
+* [[Freezes]]: A page discussing stumpwm freezes
+* [[Compiling SBCL]]: A step by step on compiling SBCL
+* [[Compiling CLISP]]: instructions to get CLISP running from CVS
+* [[FAQ]]: Frequently Asked Questions
+* [[Xubuntu (xfce) and Stumpwm]]: A quick-to
+* [[Enscript Stumpwm code pdf]]: lisp file's pdf
+
+Customizations
+--------------
+
+* [[Handling the Gimp]]: One approach to using programs that start many windows, like the Gimp
+* [[Work with Emacsclient]]: Invoke emacslient from CLI, raise emacs window then return back
+* [[StumpPatches]]: User contributed patches
+* [[StumpWM Package Guidlines]]: How to get your package working with and/or included in StumpWM
+* [[Tips and Tricks]]: Don't feel like browsing through a whole .stumpwmrc for gems of wisdom?
+* [[Stump-friendly Tools]]: other software that works particularly well with keyboard control and/or StumpWM
+
+Developer Zone
+--------------
+* [[Bugs]]: Here are bugs yet to be crushed. Have a go at them if you're interested
+* [[Suggested improvements]]
+* [[AwesomeModeLine]]: An attempt to create a more powerfull mode-line
+
+Logo Creation
+-------------
+
+* [[StumpWM]] needs a [[NewLogo]] for this page
