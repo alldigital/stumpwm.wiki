@@ -22,7 +22,7 @@ Documentation
 * [[Compiling SBCL]]: A step by step on compiling SBCL
 * [[Compiling CLISP]]: instructions to get CLISP running from CVS
 * [[FAQ]]: Frequently Asked Questions
-* [[Xubuntu (xfce) and Stumpwm]]: A quick-to
+* [[Xubuntu (XFCE) and Stumpwm | Xubuntu-XFCE-AndStumpWM]]: A quick-to
 * [[Enscript Stumpwm code pdf]]: lisp file's pdf
 
 Customizations
