@@ -8,7 +8,7 @@ This is a really special pages, guys. Keep it coming.
 * a small penis with caption: "the technique counts"
 * a tree that looks like an upside-down lambda. made out of chainsaws
 * a shrub that bears a striking resemblance to John McCarthy
-* An [Igor](http://en.wikipedia.org/wiki/Igor_(Discworld)) stitching a stump.
+* An [Igor](http://en.wikipedia.org/wiki/Igor_(Discworld\)) stitching a stump.
 * A tree stump that resembles the character Stump from the cartoon Angry Beavers.
 
 ## Stick your suggested logo images here ##
@@ -113,15 +113,11 @@ Maybe not a good logo for the project, but it would definitely look cool on the 
 
 ***
 
-![](http://hcl-club.lu/~enigma/files/images/stumpwm/) By sepisultrum
+<http://hcl-club.lu/~enigma/files/images/stumpwm/> By sepisultrum
 
 ***
 
 ![](http://imgs.xkcd.com/comics/unspeakable_pun.jpg)
-
-***
-
-![](http://www.alice-dsl.net/david.hansen/stumpwm.jpg)
 
 ***
 
