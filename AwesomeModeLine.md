@@ -28,4 +28,4 @@ Download & contribute
 
 Git the code:
 
-git clone http://hcl-club.lu/~enigma/files/code/awesome-mode-line.git/
+    git clone http://hcl-club.lu/~enigma/files/code/awesome-mode-line.git/

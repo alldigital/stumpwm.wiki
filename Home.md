@@ -1,4 +1,4 @@
-This is a wiki about the [StumpWm][http://www.nongnu.org/stumpwm/] window
+This is a wiki about the [StumpWm](http://www.nongnu.org/stumpwm/) window
 manager for X. Please join us in saying hello to complete customization!
 
 There is a single mailing list for all manner of discussion related to Stumpwm. Subscribe here: <http://mail.nongnu.org/mailman/listinfo/stumpwm-devel>
