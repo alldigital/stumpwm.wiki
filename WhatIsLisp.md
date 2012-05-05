@@ -8,7 +8,9 @@ great for StumpWM. I will continue on this theme just below.
 The Oroborus Window Manager is, according to its homepage "a really minimalistic
 window manager." They elaborate as follows: "'Minimalistic' means that the
 Oroborus window manager doesn't provide some things other window managers
-provide." Which, interestingly enough, is something that the Oroborus window
+provide." Which, interestingly enough, is something that the Oroboru-recommended-doc texlive-luatex texlive-metapost texlive-metapost-doc texlive-pictures texlive-pictures-doc texlive-pstricks texlive-pstricks-doc
+  texlive-science texlive-science-doc tipa
+The following pacs window
 manager has in common with StumpWM. But not -- and I repeat ''not'' -- with
 Lisp. Ever since the introduction of
 [Garnet](http://garnetlisp.sourceforge.net/), Lisp has provided all the same
