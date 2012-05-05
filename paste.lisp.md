@@ -1,5 +1,4 @@
-
-
+```cl
     ;; -*-lisp-*-
     ;;paste.lisp --- my Common Lisp package to enhance pasting in Stumpwm
     ;;Copyright (C) 2006 by gwern
@@ -87,3 +86,4 @@
       (screen-current-window (current-screen)) 
       (check-type (gethash paste-number-arg *paste-hash*) string))   
      )
+```
