@@ -44,7 +44,9 @@ That's relatively easy since SBCL includes asdf by default. Try to open sbcl and
 
 Then build stumpwm. See [[SetUp]]
 
-== Using clbuild ==
+Using clbuild
+-------------
+
 An alternative for building sbcl from source is to use the clbuild project. The
 bottom of the [[SetUp]] page has the details of setting up stumpwm with swank
 using clbuild, and the clbuild instructions are there.
