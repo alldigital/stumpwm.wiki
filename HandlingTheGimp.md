@@ -17,7 +17,7 @@ me in #stumpwm!
 ## Define a layout ##
 
 My layout looks like this:
-
+```
     ------------
    |0  |2       |
    |   |        |
@@ -25,7 +25,7 @@ My layout looks like this:
    |1  |        |
    |   |        |
     ------------
-
+```
 The little windows fit in frames 0 and 1 and the main image windows (and
 everything else) go in frame 2. Save this layout to a file with the dump-group
 command.
