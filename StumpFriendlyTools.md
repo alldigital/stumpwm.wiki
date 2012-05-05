@@ -5,7 +5,7 @@ Here is a list of other software that helps you lead a keyboard-driven life.
   that uses Emacs-keybindings to make keyboard control easier
 * [KeySnail](http://wiki.github.com/mooz/keysnail/) : a Firefox extension that
   provides a lot of commands and functions which emulate the Emacs behavior. See
-  also [http://wiki.github.com/mooz/keysnail/plugin HoK plugin].
+  also [HoK plugin](http://wiki.github.com/mooz/keysnail/plugin).
 * [Firemacs](https://addons.mozilla.org/en-US/firefox/addon/4141) : a Firefox
   extension for using Emacs-keybindings with Firefox.
 * [Vimperator](http://vimperator.org/trac/wiki/Vimperator) : a Firefox extension
