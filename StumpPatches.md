@@ -33,6 +33,7 @@ Some applications can take a few seconds to load and then pop up suddenly while 
 
 For current CVS 2007 May.
 
+```cl
     (defun window-should-seize-focus (window)
       (equalp (xlib:get-wm-class (window-xwin window)) "urxvt"))
 
@@ -69,9 +70,11 @@ For current CVS 2007 May.
                    (window-should-seize-focus window)))))
 
     (setf *deny-raise-request* *deny-map-request*)
+```
 
 For the 2006 Debian package
 
+```cl
     (defun window-should-seize-focus (window screen)
       (declare (ignore screen))
       (equalp (xlib:get-wm-class window) "urxvt"))
@@ -99,6 +102,7 @@ For the 2006 Debian package
               (window-should-seize-focus window screen))
           (frame-raise-window screen (window-frame screen window) window)
           (hide-window window)))))
+```
 
 John Fremlin (john at fremlin.org)
 
@@ -109,13 +113,16 @@ The normal reload does not reload the stumpwmrc for some reason. This fixes it
 
 For CVS 2007 May
 
+```cl
     (define-stumpwm-command "reload-all" ()
         (run-commands
          "reload"
          "loadrc"))
+```
 
 For the 2006 Debian package
 
+```cl
     (define-stumpwm-command "reload" (screen)
       (echo-string screen "Reloading StumpWM...")
       (asdf:operate 'asdf:load-op :stumpwm)
@@ -124,6 +131,7 @@ For the 2006 Debian package
              (if success
                  "Reloading StumpWM...Done"
                  (format nil "Error loading ~A: ~A" rc err)))))
+```
 
 John Fremlin (john at fremlin.org)
 
@@ -135,6 +143,7 @@ appear in vgroups and such (unless *list-hidden-groups* is set). You can show
 the content of the trash with "trash-show". The group is automatically removed
 when its last window is destroyed (and recreated on demand).
 
+```cl
     (defvar *trash-group* '()
       "Group containing the trashed windows")
 
@@ -176,3 +185,4 @@ when its last window is destroyed (and recreated on demand).
     ; sample bindings
     (define-key *root-map* (kbd "_") "trash-window")
     (define-key *root-map* (kbd "M-SPC") "trash-show")
+```
