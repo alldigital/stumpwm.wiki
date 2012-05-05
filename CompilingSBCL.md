@@ -6,6 +6,7 @@ StumpWM. To do this, create a file called `customize-target-features.lisp' in
 SBCL's top directory (the one that you got when you unpacked the code). Add the
 following code:
 
+```cl
     (lambda (features)
       (flet ((enable (x)
                (pushnew x features))
@@ -14,6 +15,7 @@ following code:
         ;; Everything after this line should start with either `enable' or `disable'
         ;; and be part of this same lambda.
         (disable :sb-thread)))
+```
 
 NOTE: threads are not enabled by default. No need to disable them.
 
@@ -37,10 +39,12 @@ To compile stumpwm you need that SBCL has some modules compiled:
 
 That's relatively easy since SBCL includes asdf by default. Try to open sbcl and do:
 
+```cl
     (require 'asdf)
     (require 'asdf-install)
     (asdf-install:install 'clx)
     (asdf-install:install 'cl-ppcre)
+```
 
 Then build stumpwm. See [[SetUp]]
 
