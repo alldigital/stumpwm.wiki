@@ -23,7 +23,7 @@ Documentation
 * [[Compiling CLISP | CompilingCLISP]]: instructions to get CLISP running from CVS
 * [[FAQ]]: Frequently Asked Questions
 * [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-to
-* [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-Precise-Gnome-StumpWM]]: A 90%-working config
+* [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-12.04-and-Gnome-and-StumpWM]]: A 90%-working config
 * [[Enscript Stumpwm code PDF | EnscriptStumpWMCodePDF]]: lisp file's pdf
 
 Customizations
