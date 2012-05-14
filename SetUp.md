@@ -28,7 +28,7 @@ When that's done, you'll have an executable configure script, so type (configure
 
     $ ./configure && make
 
-If this works without problem you should have an executable `stumpwm`` file in
+If this works without problem you should have an executable `stumpwm` file in
 the current directory.
 
 If this doesn't work, make sure you read step 1 and you've got the necessary
@@ -91,15 +91,16 @@ for this reason I have a symlink for ~/.xsession to ~/.xinitrc, i.e.:
 
 StumpWM should launch, with a friendly message in the top right. Press "Ctrl+t,
 ?" for a quick list of keys to get you started. You can add your own shortcuts
-in stumpwm/users.lisp . See [[Customize]]
+in stumpwm/users.lisp . See [[Customize]].
 
 Again, if you're still stuck, ask for help. :)
 
-=== Old Methods ===
+### Old Methods 
 
 Read the README from CVS. Keep in mind, though, that in order for the SBCL
 script to work, you need to add the following lines to ~/.sbclrc:
 
+```cl
     ;;; If the first user-processable command-line argument is a filename,
     ;;; disable the debugger, load the file handling shebang-line and quit.
     (let ((script (and (second *posix-argv*)
@@ -120,6 +121,7 @@ script to work, you need to add the following lines to ~/.sbclrc:
           (quit)))
     (load script)
     (quit)))
+```
 
 On some Linux, SBCL has been reported to be very slow when CPU load is high,
 making Stumpwm almost unusable. Rebuilding SBCL from source seems to fix this
@@ -132,6 +134,7 @@ issue.
 3. Change the last line in .xsession from "exec ratpoison" to "exec stumpwm".
 4. Create an executable file "stumpwm" somewhere in your $PATH with the following contents:
 
+```sh
     #!/bin/bash -e
     # We need to be bash for `type -p'.
     x="$HOME/.sbcl/cores/stumpwm-$(cksum $(type -p sbcl) | cut -d ' ' -f 1).core"
@@ -142,6 +145,7 @@ issue.
     then sbcl --disable-debugger --eval "(mapc 'require '(asdf stumpwm))" --eval "(save-lisp-and-die \"$x\" :toplevel 'stumpwm:stumpwm)"
     fi
     exec sbcl --core "$x"
+```
 
 The primary advantage of this method over the previous one is that it uses a
 core file, which boots significantly faster.

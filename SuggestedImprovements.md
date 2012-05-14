@@ -9,7 +9,8 @@ While StumpWM is no longer just a twinkle in sabett's eye, some users still cons
 * float-splits, a-la ion3 -- see
   <http://www.theonelab.com/files/float-split.swf> for an example of what this
   is.
-* a tab-list showing the contents of the current frame at the top of the frame. **And/or at the side, and/or at the bottom!
+* a tab-list showing the contents of the current frame at the top of the frame. 
+ * And/or at the side, and/or at the bottom!
 * scrolling text in the modeline for long lines of text that don't fit in their allocated area
  * breaking the mode-line into two lines would also work, and is probably simpler to code
 * give windows in the window list on the modeline a % of the total length allocated instead of an absolute number.
@@ -52,7 +53,7 @@ implemented in StumpWM:
 * redisplay # already in git 
 * redo
 * restart
-** there is soft-restart
+ * there is soft-restart
 * sdump #not a command;  (mapcar 'fdump *screen-list*)?
 * set #not a command
 * set inputwidth
@@ -108,7 +109,7 @@ implemented in StumpWM:
 * A more elaborate example .stumpwmrc; there are already a number of interesting
   things one can do, but the packaged example is simple and not very helpful,
   and in some respects is actually broken.
-* Tab completion for `colon' and `exec':
+* Tab completion for `colon` and `exec`:
  * done in CVS
 * Full Emacs-style buffer movements; for example, M-d and M-b (delete the next
   word, and delete the previous word, respectively) are missing.

@@ -39,7 +39,7 @@ Here's what the end result looks like:
     # name of loadable control center module
     # name we put on the WM spec check window
     X-GNOME-WMName=StumpWM
-    # back compat only 
+    # back compat only
     X-GnomeWMSettingsLibrary=metacity
     X-GNOME-Autostart-Phase=WindowManager
     X-GNOME-Provides=windowmanager

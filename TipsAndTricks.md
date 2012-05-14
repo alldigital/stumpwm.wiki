@@ -6,6 +6,7 @@ folks could just share the occasional bit o' wisdom.
 
 Someone's .stumpwmrc available online had the following useful functions in it:
 
+```cl
     (defun shell-command (command) "Run a shell command and display output to screen.
     This must be used in a functional side-effects-free style! If a program does not
     exit of its own accord, Stumpwm might hang!"
@@ -19,11 +20,13 @@ Someone's .stumpwmrc available online had the following useful functions in it:
     (defun cat (&rest strings) "Concatenates strings, like the Unix command 'cat'.
     A shortcut for (concatenate 'string foo bar)."
            (apply 'concatenate 'string strings))
+```
 
 Building on these, and using the (external) program xautomation, a functional
 (but ugly and non-native) equivalent to ratpoison's ratclick is possible like
 so:
 
+```cl
     (defun stump-send-click (button iterations)
       "Send a click to the current pointer location.
     `button' is which mouse button to use and `iterations' is how many times to click
@@ -35,18 +38,21 @@ so:
     (define-stumpwm-command "new-ratclick" ((button :number "Button: ") (iterations :number "How many times? "))
       (when (current-window)
          (stump-send-click button iterations)))
+```
 
 I prefer to bind these to a key, since I use a separate keymap for all my mouse
 control needs. If you provide no argument, it will prompt for both. If you
 provide one, it'll prompt for the second, and if you provide both it'll just
 click.
 
+```cl
     (define-key *rat-map* (kbd "s") "new-ratclick 1 1")
     (define-key *rat-map* (kbd "d") "new-ratclick 2 1")
     (define-key *rat-map* (kbd "f") "new-ratclick 3 1")
     (define-key *rat-map* (kbd "S") "new-ratclick 1")
     (define-key *rat-map* (kbd "D") "new-ratclick 2")
     (define-key *rat-map* (kbd "F") "new-ratclick 3")
+```
 
 ***
 
@@ -67,6 +73,7 @@ without threads seems to fix it.
 Here there is a small starting applications menu. I have it bound to <kbd>C-t
 .</kbd> which is symmetrical to <kbd>C-t c</kbd> :-)
 
+```cl
     (define-stumpwm-command "mymenu" ()
       (labels ((pick (options)
                  (let ((selection (stumpwm::select-from-menu (current-screen) options "")))
@@ -95,6 +102,7 @@ Here there is a small starting applications menu. I have it bound to <kbd>C-t
                     ;;submenu
                     ("GIMP" "gimp"))
                     ("K3B" "k3b")))
+```
 
 ***
 
@@ -102,6 +110,7 @@ This defines two new StumpWM commands: `gforward` and `gbackward` that "move"
 current group. It's quite handy when you have many groups and want to reorder
 them.
 
+```cl
     (defun swap-groups (group1 group2)
       (rotatef (slot-value group1 'number) (slot-value group2 'number)))
 
@@ -118,6 +127,7 @@ them.
     (define-stumpwm-command "gbackward" ()
       (move-group-backward)
       (echo-groups (current-screen) *group-format*))
+```
 
 ***
 
@@ -125,6 +135,7 @@ This is the code that I use to put a "gmail notifier"-style indicator in my
 mode-line. It requires the XMLS and DRAKMA packages; both of these packages are
 pretty straightforward to download and install.
 
+```cl
     (asdf:oos 'asdf:load-op '#:drakma) ; http client
     (asdf:oos 'asdf:load-op '#:xmls)   ; XML parser
 
@@ -208,11 +219,13 @@ pretty straightforward to download and install.
     (setf *screen-mode-line-format* (list "%w   "
                                           ;; ... some other modeline settings ...
                                           '(:eval (format-gmail nil))))
+```
 
 ***
 
 This is the code I use in my .stumpwmrc to display the current CPU and I/O load in the mode-line:
 
+```cl
     (defvar *prev-user-cpu* 0)
     (defvar *prev-sys-cpu* 0)
     (defvar *prev-idle-cpu* 0)
@@ -261,6 +274,7 @@ This is the code I use in my .stumpwmrc to display the current CPU and I/O load 
     (setf *screen-mode-line-format* (list "%w   "
                                           ;; ... some other modeline settings ...
                                           '(:eval (format-current-cpu-usage nil))))
+```
 
 ***
 
@@ -268,6 +282,7 @@ Commands for controlling the volume.
 
 I realized that I was only using xmodmap for volume control at this point, and decided to streamline a bit, especially since StumpWM can display arbitrary messages, which is useful to me. So here's a command to do a define-stumpwm-command for every combination amixer channel and volume-change/muting you want, without copying and pasting the same command again and again.
 
+```cl
     ;;; A command to create volume-control commands
     (defun def-volcontrol (channel amount)
       "Commands for controling the volume"
@@ -297,15 +312,19 @@ I realized that I was only using xmodmap for volume control at this point, and d
        (concat "Headphone Jack Sense toggled
     "
                (run-shell-command "amixer sset 'Headphone Jack Sense' toggle" t))))
+```
 
 Note:  If you want to use the XF86 volume keys, at present you'll need to add these lines to your .stumpwmrc, or you'll get errors.
 
+```cl
     (define-keysym #x1008ff11 "XF86AudioLowerVolume")
     (define-keysym #x1008ff12 "XF86AudioMute")
     (define-keysym #x1008ff13 "XF86AudioRaiseVolume")
+```
 
 ...and my setup.
 
+```cl
     (define-key *top-map* (kbd "XF86AudioLowerVolume")   "amixer-PCM-1-")
     (define-key *top-map* (kbd "XF86AudioRaiseVolume")   "amixer-PCM-1+")
     (define-key *top-map* (kbd "XF86AudioMute")          "amixer-PCM-toggle")
@@ -319,11 +338,13 @@ Note:  If you want to use the XF86 volume keys, at present you'll need to add th
     (define-key *top-map* (kbd "M-XF86AudioMute")        "amixer-Headphone-toggle")
 
     (define-key *top-map* (kbd "S-XF86AudioMute")        "amixer-sense-toggle")
+```
 
 ***
 
 I use groups a lot so I found I hardly used the stumpwm "select" command because it only works on the current group, so I made a different version that works for all groups in the current screen.
 
+```cl
     (defun my-global-window-names ()
       "Returns a list of the names of all the windows in the current screen."
       (let ((groups (sort-groups (current-screen)))
@@ -364,11 +385,13 @@ I use groups a lot so I found I hardly used the stumpwm "select" command because
             (switch-to-group group)
             (frame-raise-window group (window-frame window) window)
             (return)))))
+```
 
 ***
 
 This command runs the stumpwm "quit" command, but only if there aren't any windows open.
 
+```cl
     (define-stumpwm-command "safequit" ()
       "Checks if any windows are open before quitting."
       (let ((win-count 0))
@@ -382,11 +405,13 @@ This command runs the stumpwm "quit" command, but only if there aren't any windo
             (run-commands "quit")
           (message (format nil "You have ~d ~a open" win-count
                            (if (= win-count 1) "window" "windows"))))))
+```
 
 ***
 
 This displays a summary of all new mail in your mail spool. You can use it on a one-off basis or on a timer.
 
+```cl
     (defvar *newmail-timer* nil
       "Runs the mail checker.")
 
@@ -448,27 +473,33 @@ This displays a summary of all new mail in your mail spool. You can use it on a 
     (define-stumpwm-command "mailstop" ()
       "Stops the newmail timer."
       (my-stop-newmail-timer))
+```
 
 ***
 
 Fluxbox-style Alt-F# group ("desktop") switching.
 
+```cl
     (dotimes (i 13)
       (unless (eq i 0) ; F0 is non-existant and will error.
         (define-key *top-map* (kbd (format nil "M-F~a" i)) (format nil "gselect ~a" i))))
+```
 
 ***
 
 If you ever forget which key map you're in, this works kind of like Emacs' mode-line except as messages.
 
+```cl
     (defun show-key-seq (key seq val)
       (message (print-key-seq (reverse seq))))
     (add-hook *key-press-hook* 'show-key-seq)
+```
 
 ***
 
 Get EMMS to do its thing:
 
+```cl
     (defvar *my-emms-bindings*
       '(("n" "emms-next")
         ("p" "emms-previous")
@@ -482,12 +513,15 @@ Get EMMS to do its thing:
                        (concat "exec emacsclient -e '(" (cadr x) ")'")))
              *my-emms-bindings*)
         m))
+```
 
 ***
 
 Allow windows to get raised even if they are in an inactive window group:
 
+```cl
         (defun raise-urgent-window-hook (target)
           (gselect (window-group target))
           (really-raise-window target))
         (add-hook *urgent-window-hook* 'raise-urgent-window-hook)
+```

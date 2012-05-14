@@ -1,10 +1,11 @@
-If Emacs is invoked by emacslient from a command line,raise the emacs window.
-After press `C-x #', the window turn auto back.
+If Emacs is invoked by emacslient from a command line, raise the emacs window.
+After press `C-x #`, the window turn auto back.
 
 ***
 
 First: Add follow code to your .stumpwmrc
 
+```cl
     (defvar *es-win* nil
       "to hold the windo called emacsclient")
     (defun save-es-called-win ()
@@ -18,28 +19,33 @@ First: Add follow code to your .stumpwmrc
         (focus-all win)
         (unless (eq frame old-frame)
           (show-frame-indicator group))))
+```
 
 ***
 
 Second: In you .emacs you have to include
 
+```cl
     (add-hook 'after-init-hook 'server-start)
     (setq server-raise-frame t)
 
     (if window-system
         (add-hook 'server-done-hook
                   (lambda () (shell-command "stumpish 'eval (stumpwm::return-es-called-win stumpwm::*es-win*)'"))))
+```
 
 ***
 
 Third:
 
+```sh
     cat > ~/bin/es << EOF
     #!/bin/sh
 
     stumpish 'eval (stumpwm::save-es-called-win)' > /dev/null
     emacsclient --alternate-editor=$ALTERNATE_EDITOR "$@"
     EOF
+```
 
 ***
 
@@ -49,9 +55,11 @@ raise up and after you finish with `C-x #' the window will turn back.
 And you may set default editor to `es`.
 ***
 
+```sh
     export EDITOR=es
     export ALTERNATE_EDITOR=vi
     export VISUAL=es
+```
 
 ***
 

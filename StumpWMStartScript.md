@@ -2,7 +2,7 @@
 `go-update' function, changing `cvs up' for `git pull origin' --
 [Exal](http://stumpwm.antidesktop.net/cgi-bin/wiki/Exal)
 
-
+```sh
     #! /bin/sh
     # ``start-stumpwm.sh'' created on Saturday February 03, 09:56PM 2007 by simias
     # Last update: <Friday May 18, 06:46PM 2007 by simias>
@@ -87,3 +87,4 @@
             message="Unknown event ($ret)"
         esac
     done
+```
