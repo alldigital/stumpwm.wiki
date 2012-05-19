@@ -4,7 +4,11 @@ After some initial frustrations, I got StumpWM working with the new Ubuntu LTS (
 Get StumpWM working with Gnome, so we can use gnome-panel. (I installed "gnome-session-fallback", I'm not sure if this is required...)
 
 #Caveats
-This config initially doesn't load correctly, for some reason. StumpWM loads and shows its greeting message, but the prefix key doesn't work and the background is black. However, restarting the X server with Ctrl-Shift-Backspace makes everything (re)load correctly and then everything works perfectly.
+This config initially doesn't load correctly, for some reason. StumpWM loads and shows its greeting message, but the prefix key doesn't work and the background is black (or you might still have the background of the login screen). Luckily, after some sort of ~30 seconds timeout, things finish loading correctly and then everything works perfectly.
+
+(I initially thought it was my restarting the X server with Ctrl-Shift-Backspace that made everything (re)load correctly, but that was just coincidence. It turns out that the Ctrl-Shift-Backspace key sequence does nothing while in the initial "limbo", and things just load automatically after the aforementioned timeout.)
+
+In case you really get stuck, try pressing Ctrl-Alt-F1 to switch to a console, then invoke `kill $(pidof gnome-session)` (or the equivalent with ` but the wiki is foiling me). This should take you back to the graphical login screen.
 
 #Preview
 Here's what the end result looks like:
