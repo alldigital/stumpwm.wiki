@@ -86,6 +86,7 @@ implemented in StumpWM:
 * Xinerama support!
 * A variable to control what happens when a new frame is created (pull the current window in it, the last one or maybe something else...)
 * Emacs' describe-key (C-h k) function.
+  * Already implemented.
 * Truncation of window titles in the modeline.  Some apps (e.g. firefox) sometimes use very long window titles.
 * A variable someone like the clipboard except separate. That one could load the
   name of the current window into.  One could then pull the window out.  IE,
