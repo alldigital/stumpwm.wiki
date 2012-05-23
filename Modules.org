@@ -1,0 +1,19 @@
+Modules are a way to extend StumpWM using Lisp code.
+
+Being implemented in Lisp, you have all the facilities of a Lisp system in your hands to write your own module. Before doing that, read [[StumpWMPackageGuidelines][the guideline]] for writing new modules.
+
+* Contrib
+  StumpWM comes with various modules in the source distribution. All of them can be found inside `contrib/'.
+  
+  To load one of those modules, insert in your `~/.stumpwmrc' file:
+  
+#+begin_src lisp
+  (load-module "foo")
+#+end_src
+
+  Where `foo' is the name of the module you want to be loaded during StumpWM's startup.
+
+* Community
+  Not every module ships with StumpWM and, in fact, there has been a movement of separating the core project StumpWM from modules. So, below there are the ever growing list of modules contributed by the community.
+
+  + [[https://gitorious.org/pavol/pavol][pavol]] :: A simple module to control the volume of one PulseAudio's sink
