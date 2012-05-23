@@ -32,7 +32,7 @@ Customizations
 * [[Handling the Gimp | HandlingTheGimp]]: One approach to using programs that start many windows, like the Gimp
 * [[Work with Emacsclient | WorkWithEmacsclient]]: Invoke emacslient from CLI, raise emacs window then return back
 * [[StumpPatches]]: User contributed patches
-* [[StumpWM Package Guidlines | StumpWMPackageGuidelines]]: How to get your package working with and/or included in StumpWM
+* [[StumpWM Package Guidelines | StumpWMPackageGuidelines]]: How to get your package working with and/or included in StumpWM
 * [[Tips and Tricks | TipsAndTricks]]: Don't feel like browsing through a whole .stumpwmrc for gems of wisdom?
 * [[Stump-friendly Tools | StumpFriendlyTools]]: other software that works particularly well with keyboard control and/or StumpWM
 
