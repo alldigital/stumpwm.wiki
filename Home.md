@@ -35,6 +35,7 @@ Customizations
 * [[StumpWM Package Guidelines | StumpWMPackageGuidelines]]: How to get your package working with and/or included in StumpWM
 * [[Tips and Tricks | TipsAndTricks]]: Don't feel like browsing through a whole .stumpwmrc for gems of wisdom?
 * [[Stump-friendly Tools | StumpFriendlyTools]]: other software that works particularly well with keyboard control and/or StumpWM
+* [[Modules | Modules]]: Programs that augment StumpWM
 
 Developer Zone
 --------------
