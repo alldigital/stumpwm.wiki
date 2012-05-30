@@ -25,6 +25,7 @@ Documentation
 * [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-to
 * [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-12.04-and-Gnome-and-StumpWM]]: A 90%-working config
 * [[Enscript Stumpwm code PDF | EnscriptStumpWMCodePDF]]: lisp file's pdf
+* [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
 
 Customizations
 --------------
