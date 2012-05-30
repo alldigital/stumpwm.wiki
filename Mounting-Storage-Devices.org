@@ -1,0 +1,14 @@
+* Mount
+People coming from GNOME or KDE might be surprise at first when they try to access their USB flash drive, for example, and realize that they were not mount after insertion.
+
+There is nothing wrong with that.
+
+GNOME and KDE are Desktop Environments while StumpWM is /just/ a Window Manager.
+
+* udisks
+  Many modern Linux distributions (including Ubuntu) use udisks to manage their storage devices. If you use one of these distributions, you can mount an USB flash drive using commands like:
+
+  $ udisks --mount /dev/sdb1
+
+** udisks-glue
+   [[https://github.com/fernandotcl/udisks-glue][udisks-glue]] can be used to automount devices.
