@@ -51,4 +51,4 @@ Here's what the end result looks like:
     X-Ubuntu-Gettext-Domain=stumpwm
 
 #Using the new StumpWM config
-Assuming you're using the default graphical lightdm login screen (or similar, such as gdm), simply log out, select the new StumpWM config, wait that things load incorrectly, then use Ctrl-Shift-Backspace to restart X. Then everything should (re)load correctly and you're good to go! Theoretically.
+Assuming you're using the default graphical lightdm login screen (or similar, such as gdm), simply log out, select the new StumpWM config, then login. What should happen is that part of the loading will happen immediately, then you're left in some kind of limbo for about 30 seconds, then things should finish loading completely, automatically. Theoretically.
