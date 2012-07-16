@@ -585,12 +585,4 @@ Make screenshot commands (module depends on zpng):
                                png)
              )))
         (zpng:finish-png png)))))
-```
-
-Usage:
-
-Whole screen
-  <prefix> : screenshot <ret> <filename.png> <ret>
-
-Focus window
-  <prefix> : screenshot-window <ret> <filename.png> <ret>
+``` 
