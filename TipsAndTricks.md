@@ -585,4 +585,17 @@ Make screenshot commands (module depends on zpng):
                                png)
              )))
         (zpng:finish-png png)))))
-``` 
+```
+
+
+***
+
+Left handed mouse:
+
+```cl
+(let ((mapping (xlib:pointer-mapping *display*)))
+  (setf (elt mapping 0) 3)
+  (setf (elt mapping 1) 2)
+  (setf (elt mapping 2) 1)
+  (setf (xlib:pointer-mapping *display*) mapping))
+```
