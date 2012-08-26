@@ -17,4 +17,4 @@ Being implemented in Lisp, you have all the facilities of a Lisp system in your 
   Not every module ships with StumpWM and, in fact, there has been a movement of separating the core project StumpWM from modules. So, below there are the ever growing list of modules contributed by the community.
 
   + [[https://gitorious.org/pavol/pavol][pavol]] :: A simple module to control the volume of one PulseAudio's sink
-  + [[https://github.com/joseph-gay/stumpwm-contrib][wicd]] :: Commands for connecting to wireless networks
+  + [[https://github.com/joseph-gay/stumpwm-contribs][wicd]] :: Commands for connecting to wireless networks
