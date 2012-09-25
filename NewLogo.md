@@ -148,6 +148,6 @@ Maybe not a good logo for the project, but it would definitely look cool on the 
 
 ***
 
-![Cool StumpWM desktop](http://imageshack.us/photo/my-images/442/stumpwmlogo1.png)
+![Cool StumpWM desktop](http://www.flickr.com/photos/87731865@N08/8024300402/)
 
 Cool StumpWM desktop
