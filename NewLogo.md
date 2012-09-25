@@ -146,7 +146,3 @@ Maybe not a good logo for the project, but it would definitely look cool on the 
              _____________
            __) \/\/ /\/\ (__
 
-***
-
-![](http://imageshack.us/f/571/stumpwmlogo.png)
-Cool stumpwm desktop.
