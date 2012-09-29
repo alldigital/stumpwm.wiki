@@ -153,6 +153,6 @@ Maybe not a good logo for the project, but it would definitely look cool on the 
 Cool StumpWM desktop
 
 ![](http://img196.imageshack.us/img196/2128/stumpwmlogo1rgb.jpg)
-
+![](http://img84.imageshack.us/img84/8214/stumpwmlogorgbwhite.jpg)
 Cool StumpWM logo (only RGB colors)
 ***
