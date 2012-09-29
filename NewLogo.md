@@ -154,5 +154,7 @@ Cool StumpWM desktop
 
 ![](http://img196.imageshack.us/img196/2128/stumpwmlogo1rgb.jpg)
 ![](http://img84.imageshack.us/img84/8214/stumpwmlogorgbwhite.jpg)
+![](http://img35.imageshack.us/img35/7195/stumpwmlogorgbpurple.jpg)
+
 Cool StumpWM logo (only RGB colors)
 ***
