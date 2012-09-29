@@ -151,7 +151,7 @@ Maybe not a good logo for the project, but it would definitely look cool on the 
 ![](http://desmond.imageshack.us/Himg442/scaled.php?server=442&filename=stumpwmlogo1.png&res=landing)
 ![](http://img35.imageshack.us/img35/7195/stumpwmlogorgbpurple.jpg)
 
-Cool StumpWM desktop
+Cool StumpWM desktop (second one use only rgb colors)
 
 ![](http://img196.imageshack.us/img196/2128/stumpwmlogo1rgb.jpg)
 ![](http://img84.imageshack.us/img84/8214/stumpwmlogorgbwhite.jpg)
