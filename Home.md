@@ -48,3 +48,8 @@ Logo Creation
 -------------
 
 * [[StumpWM]] needs a [[NewLogo]] for this page
+
+Contributer .stumpwmrc files
+----------------------------
+
+* [[BillZimmerly]]: Bill Zimmerly
