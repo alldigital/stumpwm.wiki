@@ -1,4 +1,4 @@
-;;;; -*- Mode: Lisp -*-
+<pre><code>;;;; -*- Mode: Lisp -*-
 
 ;; 20130620 (WBZ) This version of my .stumpwmrc is the culmination
 ;; of several days of study, experimentation, and asking of help
@@ -185,3 +185,4 @@
                             )))
 
 (define-key *root-map* (kbd ".") "mymenu")
+</code></pre>
