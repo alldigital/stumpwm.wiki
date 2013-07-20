@@ -209,6 +209,11 @@ steps:
 
 Note that praying is no longer required.
 
+Can I use a panel and still use the built in mode-line?
+-------------------------------------------------------
+For example have the mode-line at the top of the screen and have a panel
+at the bottom for using applications like NetworkManager.
+
 Can I use a panel other than the built in mode-line?
 ----------------------------------------------------
 Yes, using StumpWM from the [[Git]] repository. KDE's kicker and Gnome's
