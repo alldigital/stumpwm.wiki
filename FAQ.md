@@ -217,6 +217,9 @@ set its dock type *before* calling XMapWindow.
 
 <http://standards.freedesktop.org/wm-spec/wm-spec-1.4.html>
 
+* To use KDE's kicker
+see: <http://www.haskell.org/haskellwiki/Xmonad/Using_xmonad_in_KDE#Make_xmonad_your_window_manager_in_KDE>
+
  When compiling I am getting errors about "clx-system::SB-BSD-SOCKETS" missing
 ------------------------------------------------------------------------------
 I am using SBCL, and I have previously been able to build StumpWM just fine from
