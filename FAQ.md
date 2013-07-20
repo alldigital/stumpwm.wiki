@@ -217,8 +217,35 @@ set its dock type *before* calling XMapWindow.
 
 <http://standards.freedesktop.org/wm-spec/wm-spec-1.4.html>
 
-* To use KDE's kicker
-see: <http://www.haskell.org/haskellwiki/Xmonad/Using_xmonad_in_KDE#Make_xmonad_your_window_manager_in_KDE>
+### To use KDE's kicker
+
+* see: [Make_xmonad_your_window_manager_in_KDE](http://www.haskell.org/haskellwiki/Xmonad/Using_xmonad_in_KDE#Make_xmonad_your_window_manager_in_KDE)
+
+#### Notes for using the above link with stumpwm:
+
+1. For stumpwm integration you will only have to disable KDE's control of the 
+Desktops as described in the link.
+
+2. Then create the set_window_manager.sh also described in the link. 
+Hint: to get the location of your stumpwm you can execute the following in 
+Emacs: With the point (your cursor) in front of the export KDEWM= `C-u M-! which stumpwm`
+
+3. Logout of KDE and log back in. Upon logging in the Kicker will
+startup before stumpwm is finished loading. Just wait a few seconds and
+you will be greeted by the stumpwm welcome message. Stumpwm will now
+use kicker as the mode-line; so as you create groups they will show up
+in the pager(if you hover your cursor over the pager it will display
+the name of the group) if you have it on. Applications will also
+appear in the Task Manager if you have it on as well.  
+
+**Note**: 
+* If you want to make changes to any of the panels I found that it is easiest
+to create a floating group for that. `gnew-float settings` 
+
+* If you move the panel around I have noticed that it will cause things to freeze up
+and glitch for a few seconds upto a minute after making the change but
+after that everything goes back to normal.
+
 
  When compiling I am getting errors about "clx-system::SB-BSD-SOCKETS" missing
 ------------------------------------------------------------------------------
