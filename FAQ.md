@@ -326,3 +326,10 @@ The default Ctrl-T hotkey doesn't work with OpenOffice!
 -------------------------------------------------------
 
 Start OpenOffice with the -K or --headless option.
+
+Component 'stumpwm' not found
+-----------------------------
+Create source repository config for ASDF, e.g:
+~/.config/common-lisp/source-registry.conf.d/my-asdf.conf 
+with path to stumpwm directory like:
+(:tree "~/build/stumpwm/")
