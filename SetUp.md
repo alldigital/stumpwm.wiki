@@ -3,7 +3,7 @@ Step 1):
 First off, make sure you've got the necessary prerequisites, namely sbcl, clx
 and autoconf. Under debian/Ubuntu just type (as root):
 
-    # apt-get install sbcl sbcl-doc cl-clx-sbcl cl-ppcre autoconf
+    # apt-get install sbcl sbcl-doc cl-clx-sbcl cl-ppcre autoconf texinfo
 
 Package names vary from distro to distro but your distribution should come with
 a package manager so search through the database for the right packages. If that
