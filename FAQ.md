@@ -290,7 +290,7 @@ problem here: http://lists.nongnu.org/mailman/listinfo/stumpwm-devel
 How do I make keypresses show up in a message window as I press them?
 ---------------------------------------------------------------------
 
-Add the following code to your .stumpwmrc file:
+Add the following code to your .stumpwmrc file (note: this will pause every command for 0.5 seconds, making your stumpwm slightly slower):
 
     ;; Code by Male
     ;; Display the keysequence in progress
