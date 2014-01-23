@@ -17,16 +17,18 @@ start x which will start all the xfce4 stuff.
 Open the Settings Manager (Applications -> Settings -> Settings Manager).
 
 Open the Sessions and Startup and in the "Logout Sessions" section make sure the
-"Automatically save session on logout" button is selected. Now close this
-window.
+"Automatically save session on logout" button is selected. 
 
 Open the "Autostarted apps" window. Personally I got rid of PulseAudio (because
 it sucks in just about every way), and all the Tracker stuff that I don't use
 anyway. At the bottom hit the "+Add" button, Fill in the fields as appropriate,
 making sure the command field is pointing to your startstump executable script.
-Hit okay, make sure the new entry's button is selected. Close the window.
+Hit okay, make sure the new entry's button is selected. 
 
-From there open a console and do this:
+Open the "Session" tab, find the "xfwm4" entry and change its "Restart Style" to "Never".
+Close window.
+
+Open a console and do this:
 
     $ killall xfwm4
 
@@ -37,3 +39,5 @@ the races.
 
 The last thing I do is go back to "Sessions and Startup" in the "Settings
 Manager" and unselect the "Automatically save session on logout" button.
+
+
