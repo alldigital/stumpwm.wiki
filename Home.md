@@ -14,21 +14,25 @@ What is Stumpwm?
 Documentation
 -------------
 
+* [[FAQ]]: Frequently Asked Questions
+* [[SetUp]]: Legacy instructions for non-standard build paths
+* [[Customize]]: User contributed .stumpwmrc files and how to write them.
+* [[StartUp]]:  Quick start to use and modify StumpWM (Info on the
+  info manual)
 * [[Git]]: Using git with StumpWM
-* [[SetUp]]: How do I get StumpWM running?
-* [[Customize]]: How do I customize StumpWM?
-* [[StartUp]]:  Quick start to use and modify StumpWM
-* [[Freezes]]: A page discussing debugging techniques if stumpwm
 * [[Compiling SBCL | CompilingSBCL]]: A step by step on compiling SBCL
 * [[Compiling CLISP | CompilingCLISP]]: instructions to get CLISP running from CVS
-* [[FAQ]]: Frequently Asked Questions
 * [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-to
 * [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-12.04-and-Gnome-and-StumpWM]]: A 90%-working config
+* [[Freezes]]: A page discussing debugging techniques if stumpwm
 * [[Enscript Stumpwm code PDF | EnscriptStumpWMCodePDF]]: lisp file's pdf
 * [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
 
 Customizations
 --------------
+
+*Nota Bene* Many of these customizations are out of date or not
+maintained. They remain linked for historical purposes only.
 
 * [[Handling the Gimp | HandlingTheGimp]]: One approach to using programs that start many windows, like the Gimp
 * [[Work with Emacsclient | WorkWithEmacsclient]]: Invoke emacslient from CLI, raise emacs window then return back
@@ -40,16 +44,11 @@ Customizations
 
 Developer Zone
 --------------
-* [[Bugs]]: Here are bugs yet to be crushed. Have a go at them if you're interested
+* [[Bugs]]: How to file a bug report
 * [[Suggested improvements | SuggestedImprovements]]
-* [[AwesomeModeLine]]: An attempt to create a more powerfull mode-line
 
 Logo Creation
 -------------
 
 * [[StumpWM]] needs a [[NewLogo]] for this page
 
-Contributer .stumpwmrc files
-----------------------------
-
-* [[BillZimmerly]]: Bill Zimmerly
