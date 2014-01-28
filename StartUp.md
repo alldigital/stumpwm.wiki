@@ -5,8 +5,27 @@ Place
 ```
 into your .xinitrc if you start X using startx or into .xsession if you use xdm
 or similar.
+A more complicated .xinitrc may look like: 
+```
+#! /bin/bash
+eval `gnome-keyring-daemon --start --components=gpg,pkcs11,secrets,ssh`
+export GNOME_KEYRING_CONTROL
+export SSH_AUTH_SOCK
+export GPG_AGENT_INFO
+export GNOME_KEYRING_PID
 
-***
+exec xmodmap ~/.xmodmap
+exec xsetroot -cursor_name left_ptr
+exec xset s off
+exec xset b off
+exec ssh-agent /usr/local/bin/stumpwm
+```
+This sets up the gnome-keyring properly so that applications can use
+it, as well as changing some important X11 "features" like the bell or
+sticky keys.  Finally it launches stumpwm with the ssh-agent so that
+you can manage ssh keys appropriately.
+
+### Learning the Ropes
 
 StumpWM's makefile also builds stumpwm.info. It contains all sorts of
 information, including beginner's.
