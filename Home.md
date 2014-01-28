@@ -18,7 +18,7 @@ Documentation
 * [[SetUp]]: How do I get StumpWM running?
 * [[Customize]]: How do I customize StumpWM?
 * [[StartUp]]:  Quick start to use and modify StumpWM
-* [[Freezes]]: A page discussing stumpwm freezes
+* [[Freezes]]: A page discussing debugging techniques if stumpwm
 * [[Compiling SBCL | CompilingSBCL]]: A step by step on compiling SBCL
 * [[Compiling CLISP | CompilingCLISP]]: instructions to get CLISP running from CVS
 * [[FAQ]]: Frequently Asked Questions
