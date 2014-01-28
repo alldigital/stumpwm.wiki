@@ -157,4 +157,11 @@ Cool StumpWM desktop (second one use only rgb colors)
 ![](http://img84.imageshack.us/img84/8214/stumpwmlogorgbwhite.jpg)
 
 Cool StumpWM logo (only RGB colors)
+
+***
+
+![](http://i.imgur.com/aO4iAc8.png)
+
+Just an idea of logo: it's an ugly scan, I can try to make an SVG if needed.
+
 ***
