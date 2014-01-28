@@ -7,5 +7,5 @@ A few guidelines:
 
 Bugtracker
 ----------
-The official bugtracker on github: https://github.com/sabetts/stumpwm/issues/new
+The official bugtracker on github: https://github.com/sabetts/stumpwm/issues/
 
