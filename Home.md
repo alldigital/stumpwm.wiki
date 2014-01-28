@@ -22,16 +22,18 @@ Documentation
 * [[Git]]: Using git with StumpWM
 * [[Compiling SBCL | CompilingSBCL]]: A step by step on compiling SBCL
 * [[Compiling CLISP | CompilingCLISP]]: instructions to get CLISP running from CVS
-* [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-to
+* [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-HowTo
 * [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-12.04-and-Gnome-and-StumpWM]]: A 90%-working config
 * [[Freezes]]: A page discussing debugging techniques if stumpwm
-* [[Enscript Stumpwm code PDF | EnscriptStumpWMCodePDF]]: lisp file's pdf
+* [[Enscript Stumpwm code PDF | EnscriptStumpWMCodePDF]]: HowTo dump
+  the source to pdf
 * [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
 
 Customizations
 --------------
+* [[Stump-friendly Tools | StumpFriendlyTools]]: other software that works particularly well with keyboard control and/or StumpWM
 
-*Nota Bene* Many of these customizations are out of date or not
+**Nota Bene** Many of these customizations are out of date or not
 maintained. They remain linked for historical purposes only.
 
 * [[Handling the Gimp | HandlingTheGimp]]: One approach to using programs that start many windows, like the Gimp
@@ -39,7 +41,6 @@ maintained. They remain linked for historical purposes only.
 * [[StumpPatches]]: User contributed patches
 * [[StumpWM Package Guidelines | StumpWMPackageGuidelines]]: How to get your package working with and/or included in StumpWM
 * [[Tips and Tricks | TipsAndTricks]]: Don't feel like browsing through a whole .stumpwmrc for gems of wisdom?
-* [[Stump-friendly Tools | StumpFriendlyTools]]: other software that works particularly well with keyboard control and/or StumpWM
 * [[Modules | Modules]]: Programs that augment StumpWM
 
 Developer Zone
