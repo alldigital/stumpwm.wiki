@@ -165,3 +165,13 @@ Cool StumpWM logo (only RGB colors)
 Just an idea of logo: it's an ugly scan, I can try to make an SVG if needed.
 
 ***
+
+The following looks better with normal spaces between lines.
+
+    ╔════ │ │ │          ╔════  │ │ │
+    ║     └─┴─┘          ║      └─┴─┘
+    ╚═══╗ stump    or    ╚═══╗ stumpwm
+        ║ ┌─┬─┐              ║  ┌─┬─┐
+    ════╝ │ │ │          ════╝  │ │ │
+
+***
