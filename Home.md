@@ -37,6 +37,7 @@ Customizations
 maintained. They remain linked for historical purposes only.
 
 * [[Handling the Gimp | HandlingTheGimp]]: One approach to using programs that start many windows, like the Gimp
+* [[Grabbed Pointer | GrabbedPointer]]: Change default "white square" cursor
 * [[Work with Emacsclient | WorkWithEmacsclient]]: Invoke emacslient from CLI, raise emacs window then return back
 * [[StumpPatches]]: User contributed patches
 * [[StumpWM Package Guidelines | StumpWMPackageGuidelines]]: How to get your package working with and/or included in StumpWM
