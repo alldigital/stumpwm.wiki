@@ -7,3 +7,4 @@ There are also several hooks you can use to attach your hacks. Read the source o
 There are many example .stumpwmrc files floating around the internet, Google is useful in setting up here. I've removed many of the old links since they appear to have suffered bitrot.  If you would like to re-add your rc, just edit this wiki and link to a github gist, with a brief description of any goodies you've hacked up. Please try to follow the example below.
 ## Contributed StumpWM RC files:
 * [dbjergaard](https://gist.github.com/dbjergaard/3901500): Includes snippets picked up from the internet, this isn't the version I'm using now, but it shows how a typical RC file can be laid out.
+* [alezost](https://github.com/alezost/stumpwmrc): an example of ".stumpwmrc" split into several files
