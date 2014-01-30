@@ -33,6 +33,7 @@ Customizations
 --------------
 * [[Stump-friendly Tools | StumpFriendlyTools]]: other software that works particularly well with keyboard control and/or StumpWM
 * [[Grabbed Pointer | GrabbedPointer]]: Change default "white square" cursor
+
 **Nota Bene** Many of the customizations below are out of date or not
 maintained. They remain linked for historical purposes only. Please put new customization pages above so we can separate relevant information from older cruft.
 
