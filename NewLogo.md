@@ -21,7 +21,11 @@ that opacity etc. is not visible anymore. They are just here for discussion
 purposes.
 
 ***
+Here is the one I just drafted when I saw the discussion on stumpwm-devel:
+![](http://kenanb.com/static/img/stumpwm.png)
+Kenan Bölükbaşı
 
+***
 ![](http://farm5.static.flickr.com/4080/4828366914_07090d4ff1.jpg)
 
 THIS IS MY PERSONAL FAVOURITE!!! The three parenthesises come from the idea
