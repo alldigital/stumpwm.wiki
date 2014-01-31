@@ -32,6 +32,15 @@ Here is the one I just drafted when I saw the discussion on stumpwm-devel:
 Kenan Bölükbaşı
 
 ***
+![](http://p.lui.li/img-40131_stumpwmlogo2_p-r-full.png)
+
+Spectral Logo.  Stumpy version.
+
+Slightly modified Midnight Snack font (removing some transparent blots, extra line shading, etc.) with added parenthesises.  I decided on this because shading inside letters look similar to spatial pattern in trees or even as blades of grass, as well as the nice contrast of bold edge outlining.
+
+Vincent Z.
+
+***
 ![](http://farm5.static.flickr.com/4080/4828366914_07090d4ff1.jpg)
 
 THIS IS MY PERSONAL FAVOURITE!!! The three parenthesises come from the idea
