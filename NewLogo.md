@@ -160,9 +160,9 @@ Cool StumpWM logo (only RGB colors)
 
 ***
 
-![](http://i.imgur.com/aO4iAc8.png)
+![](https://raw2.github.com/alezost/stumpwm-logo/master/stumpwm-logo.png)
 
-Just an idea of logo: it's an ugly scan, I can try to make an SVG if needed.
+An SVG-file is [here](https://github.com/alezost/stumpwm-logo/blob/master/stumpwm-logo.svg).
 
 ***
 
