@@ -1,4 +1,10 @@
 This is a really special pages, guys. Keep it coming.
+# Logo Survey submissions
+* three-color-logo http://farm5.static.flickr.com/4080/4828366914_07090d4ff1.jpg
+* three-color-butterfly http://farm5.static.flickr.com/4078/4828366908_b1d8a0ec3f.jpg
+* ascii-logo, S W M in ascii pipes with stump or stumpwm in the middle
+* kenanb, stumpwm in DeJaVu Sans http://kenanb.com/static/img/stumpwm.png
+
 
 ## Logo ideas yet to be implemented ##
 
