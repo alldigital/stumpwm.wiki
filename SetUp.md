@@ -1,3 +1,11 @@
+# For Current visitors  
+For the latest setup and install see [README.md](https://github.com/sabetts/stumpwm#build--start-stumpwm).
+
+These setup instructions are from the old wiki. It is unclear if they
+are applicable or even functional.  The information contained within
+may be dated or incorrect.  It is preserved here for historical
+curiousity only.
+
 ## NetBSD Setup ##
 
 If you have pkgsrc-current from http://www.pkgsrc.org and pkgsrc-wip from
