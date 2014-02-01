@@ -1,4 +1,10 @@
 This is a really special pages, guys. Keep it coming.
+# Logo Survey submissions
+* three-color-logo http://farm5.static.flickr.com/4080/4828366914_07090d4ff1.jpg
+* three-color-butterfly http://farm5.static.flickr.com/4078/4828366908_b1d8a0ec3f.jpg
+* ascii-logo, S W M in ascii pipes with stump or stumpwm in the middle
+* kenanb, stumpwm in DeJaVu Sans http://kenanb.com/static/img/stumpwm.png
+
 
 ## Logo ideas yet to be implemented ##
 
@@ -21,7 +27,20 @@ that opacity etc. is not visible anymore. They are just here for discussion
 purposes.
 
 ***
+Here is the one I just drafted when I saw the discussion on stumpwm-devel:
+![](http://kenanb.com/static/img/stumpwm.png)
+Kenan Bölükbaşı
 
+***
+![](http://p.lui.li/img-40131_stumpwmlogo2_p-r-full.png)
+
+Spectral Logo.  Stumpy version.
+
+Slightly modified Midnight Snack font (removing some transparent blots, extra line shading, etc.) with added parenthesises.  I decided on this because shading inside letters look similar to spatial pattern in trees or even as blades of grass, as well as the nice contrast of bold edge outlining.
+
+Vincent Z.
+
+***
 ![](http://farm5.static.flickr.com/4080/4828366914_07090d4ff1.jpg)
 
 THIS IS MY PERSONAL FAVOURITE!!! The three parenthesises come from the idea
@@ -160,9 +179,9 @@ Cool StumpWM logo (only RGB colors)
 
 ***
 
-![](http://i.imgur.com/aO4iAc8.png)
+![](https://raw2.github.com/alezost/stumpwm-logo/master/stumpwm-logo.png)
 
-Just an idea of logo: it's an ugly scan, I can try to make an SVG if needed.
+An SVG-file is [here](https://github.com/alezost/stumpwm-logo/blob/master/stumpwm-logo.svg).
 
 ***
 

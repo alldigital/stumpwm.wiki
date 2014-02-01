@@ -32,9 +32,10 @@ Documentation
 Customizations
 --------------
 * [[Stump-friendly Tools | StumpFriendlyTools]]: other software that works particularly well with keyboard control and/or StumpWM
+* [[Grabbed Pointer | GrabbedPointer]]: Change default "white square" cursor
 
-**Nota Bene** Many of these customizations are out of date or not
-maintained. They remain linked for historical purposes only.
+**Nota Bene** Many of the customizations below are out of date or not
+maintained. They remain linked for historical purposes only. Please put new customization pages above so we can separate relevant information from older cruft.
 
 * [[Handling the Gimp | HandlingTheGimp]]: One approach to using programs that start many windows, like the Gimp
 * [[Work with Emacsclient | WorkWithEmacsclient]]: Invoke emacslient from CLI, raise emacs window then return back

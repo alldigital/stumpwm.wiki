@@ -1,14 +1,21 @@
 While StumpWM is no longer just a twinkle in sabett's eye, some users still consider it imperfect.
 
-## Projects ##
+Use this as scratch space for coming up with ideas that we can implement going forward!
 
-* EclPort
+## Projects ##
+* Revitalize StumpWM
+  * Update wiki to remove old information
+  * Implement pull requests that have been requested
+  * Fix any "easy" bugs from the old bug tracker
+  * Release 0.9.8
+* Revamp plugin system
+  * After releasing 0.9.8, I(@dbjergaard) want to use git's submodule feature to allow developers of plugins to go at their own pace. 
 
 ## General ##
 
-* float-splits, a-la ion3 -- see
+* float-splits, a-la ion3 -- ~~see
   <http://www.theonelab.com/files/float-split.swf> for an example of what this
-  is.
+  is.~~ Link is dead, can we get an example? 
 * a tab-list showing the contents of the current frame at the top of the frame. 
  * And/or at the side, and/or at the bottom!
 * scrolling text in the modeline for long lines of text that don't fit in their allocated area
