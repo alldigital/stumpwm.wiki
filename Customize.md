@@ -8,3 +8,4 @@ There are many example .stumpwmrc files floating around the internet, Google is 
 ## Contributed StumpWM RC files:
 * [dbjergaard](https://gist.github.com/dbjergaard/3901500): Includes snippets picked up from the internet, this isn't the version I'm using now, but it shows how a typical RC file can be laid out.
 * [alezost](https://github.com/alezost/stumpwmrc): an example of ".stumpwmrc" split into several files
+* [billzimmerly](https://gist.github.com/dbjergaard/8776184): Show's how to create a custom app menu and run conky
