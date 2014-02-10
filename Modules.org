@@ -29,11 +29,16 @@ module is stored on github as stumpwm-wallpaper
 Alice hate's using feh, and wants to use Bob's awesome code. Alice
 isn't a lisper, but has been using screen and emacs for a long time. 
 Alice types:
+```
 $ git clone github/stumpwm-wallpaper ~/quicklisp/local-projects/stumpwm-wallpaper
+```
+
 
 and then she adds to her init file:
+```lisp
 (ql:quickload :stumpwm-wallpaper)
 (stumpwm-wallpaper:set-wallpaper "~/Pictures/Kittens.jpg")
+```
 
 Now lets say Carol wants to start writing a module, she opens our wiki
 and sees instructions that amount walk her through setting up a "Hello
