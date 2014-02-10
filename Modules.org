@@ -19,3 +19,34 @@ Being implemented in Lisp, you have all the facilities of a Lisp system in your 
   + [[https://gitorious.org/pavol/pavol][pavol]] :: A simple module to control the volume of one PulseAudio's sink
   + [[https://github.com/joseph-gay/stumpwm-contribs][wicd]] :: Commands for connecting to wireless networks
   + [[https://github.com/jdfight/stumpwm-cmus][stumpwm-cmus]] :: Cmus playback control and browsing integration
+
+* Restructuring contrib (brainstorming)
+Example use case: 
+Bob writes a wallpaper setter that uses clx and another image library
+and has stumpwm commands that make it easy to set the wallpaper, his
+module is stored on github as stumpwm-wallpaper
+
+Alice hate's using feh, and wants to use Bob's awesome code. Alice
+isn't a lisper, but has been using screen and emacs for a long time. 
+Alice types:
+$ git clone github/stumpwm-wallpaper ~/quicklisp/local-projects/stumpwm-wallpaper
+
+and then she adds to her init file:
+(ql:quickload :stumpwm-wallpaper)
+(stumpwm-wallpaper:set-wallpaper "~/Pictures/Kittens.jpg")
+
+Now lets say Carol wants to start writing a module, she opens our wiki
+and sees instructions that amount walk her through setting up a "Hello
+world" module that messages "Hello world" after the stumpwm welcome
+screen.
+
+After that, all Carol has to do to make her module available to others
+is to add documentation to the wiki and advertise it to stumpwm-devel.
+
+Now lets say after a while Carol's module becomes wildly popular and
+really fundamentally changes the stumpwm experience for the better, at
+this point it make sense to include and support it in the core version
+shipped with each major release (think emacs and org-mode).  User's who
+want the bleeding edge of Carol's work use the above mentioned way,
+user's who want a stable experience with no fuss use the version shipped
+and supported by stumpwm.
