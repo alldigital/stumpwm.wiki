@@ -21,7 +21,7 @@ Being implemented in Lisp, you have all the facilities of a Lisp system in your 
   + [[https://github.com/jdfight/stumpwm-cmus][stumpwm-cmus]] :: Cmus playback control and browsing integration
 
 * Restructuring contrib (brainstorming)
-Example use case: 
+** Example use case: 
 Bob writes a wallpaper setter that uses clx and another image library
 and has stumpwm commands that make it easy to set the wallpaper, his
 module is stored on github as stumpwm-wallpaper
@@ -55,3 +55,15 @@ shipped with each major release (think emacs and org-mode).  User's who
 want the bleeding edge of Carol's work use the above mentioned way,
 user's who want a stable experience with no fuss use the version shipped
 and supported by stumpwm.
+** Linux Distro distribution
+Dawn is an ubuntu user who wants to give stumpwm a try, she installs
+it with =apt-get=, and then reads the wiki for configuring her rc
+file.  
+
+Bob's wallpaper library has been included in the modules that fall
+under the stumpwm organization on github.  Since this is part of the
+stumpwm experience, it has its own package in ubuntu called
+=stumpwm-goodies= which Dawn can install with =apt-get=, she installs
+them, and configures them from the wiki without ever knowing that
+quicklisp exists, or what a lisp-macro is, all she knows is that her
+init file contains a lot of parentheses.
