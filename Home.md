@@ -1,3 +1,5 @@
+![](http://www.kenanb.com/static/img/stumpwm-logo/stumpwm-logo-square.png)
+
 This is a wiki about the [StumpWM](http://www.nongnu.org/stumpwm/) window
 manager for X. Please join us in saying hello to complete customization!
 
