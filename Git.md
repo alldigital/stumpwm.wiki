@@ -5,7 +5,7 @@ Just git it already
 
 Clone the repository:
 
-    $ git clone git@github.com:sabetts/stumpwm.git
+    $ git clone git@github.com:stumpwm/stumpwm.git
 
 Build StumpWM
 
