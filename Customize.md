@@ -2,7 +2,7 @@ When [[StumpWM]] starts up, it will load the contents of `~/.stumpwmrc`. Place y
 
 There are also several hooks you can use to attach your hacks. Read the source or stumpwm.info for details.
 
-[[StumpWM]] includes a sample `~/.stumpwmrc` called `sample-stumpwmrc.lisp`. [You can view an online copy here](https://github.com/sabetts/stumpwm/blob/master/sample-stumpwmrc.lisp)
+[[StumpWM]] includes a sample `~/.stumpwmrc` called `sample-stumpwmrc.lisp`. [You can view an online copy here](https://github.com/stumpwm/stumpwm/blob/master/sample-stumpwmrc.lisp)
 
 There are many example .stumpwmrc files floating around the internet, Google is useful in setting up here. I've removed many of the old links since they appear to have suffered bitrot.  If you would like to re-add your rc, just edit this wiki and link to a github gist, with a brief description of any goodies you've hacked up. Please try to follow the example below.
 ## Contributed StumpWM RC files:
