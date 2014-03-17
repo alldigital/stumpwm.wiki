@@ -11,6 +11,7 @@ What is Stumpwm?
 ----------------
 
 * [[Background]]
+* [[Basic Concepts | BasicConcepts]]
 * [[What is Lisp | WhatIsLisp]]
 
 Documentation
