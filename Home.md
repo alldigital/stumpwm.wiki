@@ -18,8 +18,9 @@ Documentation
 -------------
 
 * [[FAQ]]: Frequently Asked Questions
+* [[Using Frames and Windows | FramesWindows]]: Working with StumpWM's most basic layout commands
 * [[SetUp]]: Legacy instructions for non-standard build paths
-* [[Customize]]: User contributed .stumpwmrc files and how to write them.
+* [[Customize]]: User contributed .stumpwmrc files and how to write them
 * [[StartUp]]:  Quick start to use and modify StumpWM (Info on the
   info manual)
 * [[Git]]: Using git with StumpWM
