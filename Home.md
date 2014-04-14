@@ -27,7 +27,7 @@ Documentation
 * [[Compiling SBCL | CompilingSBCL]]: A step by step on compiling SBCL
 * [[Compiling CLISP | CompilingCLISP]]: instructions to get CLISP running from CVS
 * [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-HowTo
-* [[Working with KDE's Plasma Desktop][kde-plasma-dekstop]]: Configuration tweaks to make them play nice.
+* [[Working with KDE's Plasma Desktop | kde-plasma-dekstop]]: Configuration tweaks to make them play nice.
 * [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-12.04-and-Gnome-and-StumpWM]]: A 90%-working config
 * [[Freezes]]: A page discussing debugging techniques if stumpwm
 * [[Enscript Stumpwm code PDF | EnscriptStumpWMCodePDF]]: HowTo dump
