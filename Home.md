@@ -54,8 +54,5 @@ Developer Zone
 * [[Bugs]]: How to file a bug report
 * [[Suggested improvements | SuggestedImprovements]]
 
-Logo Creation
--------------
 
-* [[StumpWM]] needs a [[NewLogo]] for this page
 
