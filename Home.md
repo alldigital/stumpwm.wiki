@@ -25,6 +25,7 @@ Documentation
   info manual)
 * [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-HowTo
 * [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-12.04-and-Gnome-and-StumpWM]]: A 90%-working config
+
 ### Esoteric
 * [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
 * [[SetUp]]: Legacy instructions for non-standard build paths
