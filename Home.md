@@ -16,22 +16,23 @@ What is Stumpwm?
 
 Documentation
 -------------
-
+### Common
 * [[FAQ]]: Frequently Asked Questions
-* [[Using Frames and Windows | Frames-and-Windows]]: Working with StumpWM's most basic layout commands
-* [[SetUp]]: Legacy instructions for non-standard build paths
 * [[Customize]]: User contributed .stumpwmrc files and how to write them
+* [[Using Frames and Windows | Frames-and-Windows]]: Working with StumpWM's most basic layout commands
+* [[Git]]: Using git with StumpWM (a mini tutorial)
 * [[StartUp]]:  Quick start to use and modify StumpWM (Info on the
   info manual)
-* [[Git]]: Using git with StumpWM
-* [[Compiling SBCL | CompilingSBCL]]: A step by step on compiling SBCL
-* [[Compiling CLISP | CompilingCLISP]]: instructions to get CLISP running from CVS
 * [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-HowTo
 * [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-12.04-and-Gnome-and-StumpWM]]: A 90%-working config
+### Esoteric
+* [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
+* [[SetUp]]: Legacy instructions for non-standard build paths
+* [[Compiling SBCL | CompilingSBCL]]: A step by step on compiling SBCL
+* [[Compiling CLISP | CompilingCLISP]]: instructions to get CLISP running from CVS
 * [[Freezes]]: A page discussing debugging techniques if stumpwm
 * [[Enscript Stumpwm code PDF | EnscriptStumpWMCodePDF]]: HowTo dump
   the source to pdf
-* [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
 
 Customizations
 --------------
