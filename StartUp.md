@@ -25,6 +25,24 @@ it, as well as changing some important X11 "features" like the bell or
 sticky keys.  Finally it launches stumpwm with the ssh-agent so that
 you can manage ssh keys appropriately.
 
+## Start Script ##
+Shell script meant to be executed as end client from xinitrc (or xsession or
+any script you start stumpwm from)
+
+The script will pop up a window asking what to do, you can start
+or update stumpwm (from cvs), start an other wm (twm by default)
+or exit.
+
+Each time you exit the current wm, the script will pop up this
+window again, so you can switch to an other wm without killing
+X (and all the running windows)
+
+You'll probably have to modify it to reflect your settings.
+
+Obtain it here:
+[[StumpWMStartScript]]
+
+
 ### Learning the Ropes
 
 StumpWM's makefile also builds stumpwm.info. It contains all sorts of

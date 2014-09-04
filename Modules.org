@@ -3,25 +3,38 @@ Modules are a way to extend StumpWM using Lisp code.
 Being implemented in Lisp, you have all the facilities of a Lisp system in your hands to write your own module. Before doing that, read [[StumpWMPackageGuidelines][the guideline]] for writing new modules.
 
 * Contrib
-  StumpWM comes with various modules in the source distribution. All of them can be found inside `contrib/'.
-  
-  To load one of those modules, insert in your `~/.stumpwmrc' file:
+To get a copy of all core stumpwm modules:
+#+BEGIN_EXAMPLE
+git clone https://github.com/stumpwm/stumpwm-contrib.git ~/stumpwm/contrib
+#+END_EXAMPLE
+The default directory is =contrib= in the stumpwm build directory,
+however you can modify this by using =set-contrib-dir=.
+
+To load one of those modules, insert in your `~/.stumpwmrc' file:
   
 #+begin_src lisp
   (load-module "foo")
 #+end_src
 
-  Where `foo' is the name of the module you want to be loaded during StumpWM's startup.
+  Where `foo' is the name of the module you want to be loaded during
+  StumpWM's startup.
 
 * Community
-  Not every module ships with StumpWM and, in fact, there has been a movement of separating the core project StumpWM from modules. So, below there are the ever growing list of modules contributed by the community.
-
-  + [[https://gitorious.org/pavol/pavol][pavol]] :: A simple module to control the volume of one PulseAudio's sink
-  + [[https://github.com/joseph-gay/stumpwm-contribs][wicd]] :: Commands for connecting to wireless networks
-  + [[https://github.com/jdfight/stumpwm-cmus][stumpwm-cmus]] :: Cmus playback control and browsing integration
+  
+Not every module ships with StumpWM and, in fact, there has been a
+movement of separating the core project StumpWM from modules. So,
+below there are the ever growing list of modules contributed by the
+community.
+ + [[https://github.com/stumpwm/stumpwm-contrib][stumpwm-contrib]] :: Modules that are supported by the core of StumpWM  
+ + [[https://gitorious.org/pavol/pavol][pavol]] :: A simple module to control the volume of one PulseAudio's sink
+ + [[https://github.com/joseph-gay/stumpwm-contribs][wicd]] :: Commands for connecting to wireless networks
+ + [[https://github.com/jdfight/stumpwm-cmus][stumpwm-cmus]] :: Cmus playback control and browsing integration
 
 * Restructuring contrib (brainstorming)
+A lot of this has been implemented with the current module system,
+but there is still work, so this is still relevant.
 ** Example use case: 
+*** Using Modules
 Bob writes a wallpaper setter that uses clx and another image library
 and has stumpwm commands that make it easy to set the wallpaper, his
 module is stored on github as stumpwm-wallpaper
@@ -29,17 +42,28 @@ module is stored on github as stumpwm-wallpaper
 Alice hate's using feh, and wants to use Bob's awesome code. Alice
 isn't a lisper, but has been using screen and emacs for a long time. 
 Alice types:
-```
+#+BEGIN_EXAMPLE
 $ git clone github/stumpwm-wallpaper ~/quicklisp/local-projects/stumpwm-wallpaper
-```
-
+#+END_EXAMPLE
 
 and then she adds to her init file:
 ```lisp
 (ql:quickload :stumpwm-wallpaper)
 (stumpwm-wallpaper:set-wallpaper "~/Pictures/Kittens.jpg")
 ```
+**** Linux Distro distribution
+Dawn is an ubuntu user who wants to give stumpwm a try, she installs
+it with =apt-get=, and then reads the wiki for configuring her rc
+file.  
 
+Bob's wallpaper library has been included in the modules that fall
+under the stumpwm organization on github.  Since this is part of the
+stumpwm experience, it has its own package in ubuntu called
+=stumpwm-goodies= which Dawn can install with =apt-get=, she installs
+them, and configures them from the wiki without ever knowing that
+quicklisp exists, or what a lisp-macro is, all she knows is that her
+init file contains a lot of parentheses.
+*** Creating Modules
 Now lets say Carol wants to start writing a module, she opens our wiki
 and sees instructions that amount walk her through setting up a "Hello
 world" module that messages "Hello world" after the stumpwm welcome
@@ -55,15 +79,3 @@ shipped with each major release (think emacs and org-mode).  User's who
 want the bleeding edge of Carol's work use the above mentioned way,
 user's who want a stable experience with no fuss use the version shipped
 and supported by stumpwm.
-** Linux Distro distribution
-Dawn is an ubuntu user who wants to give stumpwm a try, she installs
-it with =apt-get=, and then reads the wiki for configuring her rc
-file.  
-
-Bob's wallpaper library has been included in the modules that fall
-under the stumpwm organization on github.  Since this is part of the
-stumpwm experience, it has its own package in ubuntu called
-=stumpwm-goodies= which Dawn can install with =apt-get=, she installs
-them, and configures them from the wiki without ever knowing that
-quicklisp exists, or what a lisp-macro is, all she knows is that her
-init file contains a lot of parentheses.

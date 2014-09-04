@@ -27,7 +27,6 @@ Documentation
 * [[Compiling SBCL | CompilingSBCL]]: A step by step on compiling SBCL
 * [[Compiling CLISP | CompilingCLISP]]: instructions to get CLISP running from CVS
 * [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-HowTo
-* [[Working with KDE's Plasma Desktop | kde-plasma-dekstop]]: Configuration tweaks to make them play nice.
 * [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-12.04-and-Gnome-and-StumpWM]]: A 90%-working config
 * [[Freezes]]: A page discussing debugging techniques if stumpwm
 * [[Enscript Stumpwm code PDF | EnscriptStumpWMCodePDF]]: HowTo dump
@@ -37,17 +36,17 @@ Documentation
 Customizations
 --------------
 * [[Stump-friendly Tools | StumpFriendlyTools]]: other software that works particularly well with keyboard control and/or StumpWM
+* [[Modules | Modules]]: Programs that augment StumpWM
 * [[Grabbed Pointer | GrabbedPointer]]: Change default "white square" cursor
+* [[Tips and Tricks | TipsAndTricks]]: Don't feel like browsing through a whole .stumpwmrc for gems of wisdom?
 
 **Nota Bene** Many of the customizations below are out of date or not
 maintained. They remain linked for historical purposes only. Please put new customization pages above so we can separate relevant information from older cruft.
 
 * [[Handling the Gimp | HandlingTheGimp]]: One approach to using programs that start many windows, like the Gimp
 * [[Work with Emacsclient | WorkWithEmacsclient]]: Invoke emacslient from CLI, raise emacs window then return back
-* [[StumpPatches]]: User contributed patches
-* [[StumpWM Package Guidelines | StumpWMPackageGuidelines]]: How to get your package working with and/or included in StumpWM
-* [[Tips and Tricks | TipsAndTricks]]: Don't feel like browsing through a whole .stumpwmrc for gems of wisdom?
-* [[Modules | Modules]]: Programs that augment StumpWM
+* [[StumpPatches]]: User contributed patches (obsolete)
+* [[StumpWM Package Guidelines | StumpWMPackageGuidelines]]: (Update Me!) How to get your package working with and/or included in StumpWM
 
 Developer Zone
 --------------
