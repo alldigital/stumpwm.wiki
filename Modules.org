@@ -1,8 +1,30 @@
 Modules are a way to extend StumpWM using Lisp code.
 
-Being implemented in Lisp, you have all the facilities of a Lisp system in your hands to write your own module. Before doing that, read [[StumpWMPackageGuidelines][the guideline]] for writing new modules.
+Being implemented in Lisp, you have all the facilities of a Lisp
+system in your hands to write your own module. Before doing that, read
+[[StumpWMPackageGuidelines][the guideline]] for writing new modules.
 
 * Contrib
+As of 0.9.8, the =contrib/= folder has been removed from the main repo
+and moved to [[https://github.com/stumpwm/stumpwm-contrib][stumpwm/stumpwm-contrib]], we've also switched to an
+emacs-style =*load-path*=. The other major change is that modules are
+now full =asdf= systems. This has some practical implications.
+
+1. In 0.9.8, the =*contrib-dir*= is set relative to the =asdf=
+   system's location of =stumpwm=.  Normally this is where the
+   stumpwm sources live, but it be different depending on the setup. 
+2. The =*contrib-dir*= is a seed path for building the
+   =*load-path*=.  The =*load-path*= is a list of paths that contain
+   =asd= files defining =asdf= modules.  
+
+In 0.9.9, =*contrib-dir*= will default to ${HOME}/.stumpwm.d/contrib,
+there is already a branch available for testing this:
+=load-module-hacks=. 
+
+Speculating on the future (never a good idea for documentation): in
+1.0.0 and later, =*contrib-dir*= will probably no longer be supported
+in favor of =*load-path*= and friends.  
+
 To get a copy of all core stumpwm modules:
 #+BEGIN_EXAMPLE
 git clone https://github.com/stumpwm/stumpwm-contrib.git ~/stumpwm/contrib
@@ -16,8 +38,8 @@ To load one of those modules, insert in your `~/.stumpwmrc' file:
   (load-module "foo")
 #+end_src
 
-  Where `foo' is the name of the module you want to be loaded during
-  StumpWM's startup.
+Where `foo' is the name of the module you want to be loaded during
+StumpWM's startup.
 
 * Community
   
@@ -47,10 +69,11 @@ $ git clone github/stumpwm-wallpaper ~/quicklisp/local-projects/stumpwm-wallpape
 #+END_EXAMPLE
 
 and then she adds to her init file:
-```lisp
+#+BEGIN_SRC lisp
 (ql:quickload :stumpwm-wallpaper)
 (stumpwm-wallpaper:set-wallpaper "~/Pictures/Kittens.jpg")
-```
+#+END_SRC
+
 **** Linux Distro distribution
 Dawn is an ubuntu user who wants to give stumpwm a try, she installs
 it with =apt-get=, and then reads the wiki for configuring her rc
