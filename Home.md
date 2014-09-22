@@ -25,6 +25,7 @@ Documentation
   info manual)
 * [[Xubuntu (XFCE) and StumpWM | Xubuntu-XFCE-AndStumpWM]]: A quick-HowTo
 * [[Ubuntu 12.04 + Gnome + StumpWM | Ubuntu-12.04-and-Gnome-and-StumpWM]]: A 90%-working config
+
 ### Esoteric
 * [[Mounting Storage Devices | Mounting-Storage-Devices]]: How to (auto)mount storage devices
 * [[SetUp]]: Legacy instructions for non-standard build paths
@@ -47,7 +48,6 @@ maintained. They remain linked for historical purposes only. Please put new cust
 * [[Handling the Gimp | HandlingTheGimp]]: One approach to using programs that start many windows, like the Gimp
 * [[Work with Emacsclient | WorkWithEmacsclient]]: Invoke emacslient from CLI, raise emacs window then return back
 * [[StumpPatches]]: User contributed patches (obsolete)
-* [[StumpWM Package Guidelines | StumpWMPackageGuidelines]]: (Update Me!) How to get your package working with and/or included in StumpWM
 
 Developer Zone
 --------------
