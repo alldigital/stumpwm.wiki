@@ -1,6 +1,6 @@
 Modules are a way to extend StumpWM using Lisp code.
 
-Being implemented in Lisp, you have all the facilities of a Lisp system in your hands to write your own module. Before doing that, read [[StumpWMPackageGuidelines][the guideline]] for writing new modules.
+Being implemented in Lisp, you have all the facilities of a Lisp system in your hands to write your own module. Before doing that, read [[https://github.com/stumpwm/stumpwm-contrib][the contrib README]] for writing new modules.
 
 * Contrib
 To get a copy of all core stumpwm modules:
