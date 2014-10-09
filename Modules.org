@@ -1,8 +1,7 @@
 Modules are a way to extend StumpWM using Lisp code.
 
 Being implemented in Lisp, you have all the facilities of a Lisp
-system in your hands to write your own module. Before doing that, read
-[[StumpWMPackageGuidelines][the guideline]] for writing new modules.
+system in your hands to write your own module. 
 
 * Contrib
 As of 0.9.8, the =contrib/= folder has been removed from the main repo
