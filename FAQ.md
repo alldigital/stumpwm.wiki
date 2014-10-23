@@ -79,12 +79,14 @@ Now, pressing Meta-1 (without the prefix key) will call "gselect 1".
 
 ## Does StumpWM support having dual-head/multiple monitor setups?
 
-StumpWM will only use Xinerama/Xrandr info that exists. You still have
-to set up X properly.  As with any other WM.  Xrandr is a 'superset'
-of Xinerama.  StumpWM supports Xrandr too.  But only if you set it up
-first! 
+StumpWM supports multiple monitors, but they must be configured by X11.  StumpWM does not provide any logic for attaching/resizing monitors.  StumpWM will respond to RandR events and repopulate the heads (StumpWM's concept of a space for placing windows) as needed.  Occasionally RandR events will get intercepted by another program (ie `unity-settings-daemon` on recent (> 13.10) version of ubuntu).  In this case you can force the refresh of heads by running the command `refresh-heads`.  (This applies to stumpwm 0.9.9 and later).  
 
-(from <male> on #stumpwm on freenode)
+Utilities that can be useful for managing multiple displays include:
+- arandr -- http://christian.amsuess.com/tools/arandr/
+- xrandr -- https://wiki.archlinux.org/index.php/xrandr
+- grandr -- http://cgit.freedesktop.org/xorg/app/grandr/
+
+If your running StumpWM within a desktop environment, you can probably use the external monitor application that is native to the desktop environment.
 
 
 ## How do I make the caps lock key more useful?
