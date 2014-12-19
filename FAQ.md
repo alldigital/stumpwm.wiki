@@ -53,11 +53,13 @@ The short answer is that you don't. In stead, you use xmodmap to map the keycode
 ## How Do I make my windows key the prefix key?
 
 As far as I (LqR) know, the left windows key has #115 and the right one is 117.
-If it doesn't work for you, you might want to run xev to find the number of your
-windows key.
+The Windows key has also been known to be #133.If it doesn't work for you, you
+might want to run xev to find the number of your windows key.
 
 First, you need to map your windows key to a X key, for example F20. Do `xmodmap
--e "keycode 115 = F20"`. If you are going to use this setup permanently, you
+-e "keycode 115 = F20"`. You may need to clear it first with `xmodmap -e "clear mod4"`.
+
+If you are going to use this setup permanently, you
 might want to add this mapping statically by adding a line with the above
 mentioned command in your .xinitrc (before StumpWM!), or by adding `xmodmap
 $HOME/.xmodmaprc` (also before stumpwm) to your .xinitrc and adding `keycode 115
