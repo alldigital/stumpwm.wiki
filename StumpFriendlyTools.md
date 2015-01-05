@@ -1,14 +1,14 @@
 Here is a list of other software that helps you lead a keyboard-driven life.
 
-* [oneonone.el](http://www.emacswiki.org/cgi-bin/wiki/oneonone.el) : makes Emacs do one-frame-per-buffer, so you can control Emacs buffers better in StumpWM
-* [Conkeror](http://conkeror.mozdev.org/index.php) : a Mozilla-based browser
+* [oneonone.el](http://www.emacswiki.org/emacs/OneOnOneEmacs) : makes Emacs do one-frame-per-buffer, so you can control Emacs buffers better in StumpWM
+* [Conkeror](http://conkeror.org/) : a Mozilla-based browser
   that uses Emacs-keybindings to make keyboard control easier
 * [KeySnail](http://wiki.github.com/mooz/keysnail/) : a Firefox extension that
   provides a lot of commands and functions which emulate the Emacs behavior. See
   also [HoK plugin](http://wiki.github.com/mooz/keysnail/plugin).
 * [Firemacs](https://addons.mozilla.org/en-US/firefox/addon/4141) : a Firefox
   extension for using Emacs-keybindings with Firefox.
-* [Vimperator](http://vimperator.org/trac/wiki/Vimperator) : a Firefox extension
+* [Vimperator](http://www.vimperator.org/vimperator) : a Firefox extension
   for using Vim-keybindings with Firefox.
 * [wmjump](http://code.google.com/p/wmjump/) : a multi-colored menu for
   switching windows and groups.
@@ -24,6 +24,6 @@ urxvt extension that allows for mouseless yanking / opening of URLs:
 
 Nice fonts for the console junky:
 
-* [Proggy Fonts](http://www.proggyfonts.com/) : A set of monospaced bitmap programming fonts.
-* [Terminus Font](http://www.is-vn.bg/hamster/) : A clean fixed font for the
+* [Proggy Fonts](http://www.proggyfonts.net/) : A set of monospaced bitmap programming fonts.
+* [Terminus Font](http://sourceforge.net/projects/terminus-font/) : A clean fixed font for the
   console and X11. This is used in the sample stumpwmrc.
