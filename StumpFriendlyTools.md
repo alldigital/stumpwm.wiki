@@ -1,6 +1,6 @@
 Here is a list of other software that helps you lead a keyboard-driven life.
 
-* [oneonone.el](http://www.emacswiki.org/emacs/OneOnOneEmacs) : makes Emacs do one-frame-per-buffer, so you can control Emacs buffers better in StumpWM
+* [OneOnOneEmacs](http://www.emacswiki.org/emacs/OneOnOneEmacs) : makes Emacs do one-frame-per-buffer, so you can control Emacs buffers better in StumpWM
 * [Conkeror](http://conkeror.org/) : a Mozilla-based browser
   that uses Emacs-keybindings to make keyboard control easier
 * [KeySnail](http://wiki.github.com/mooz/keysnail/) : a Firefox extension that
@@ -18,9 +18,7 @@ Other potential useful software:
 * [rxvt-unicode](http://software.schmorp.de/pkg/rxvt-unicode.html) (aka urxvt) :
 Besides being a very good terminal emulator, this rxvt fork has a daemon mode
 (see the manual page for urxvtd). All your terminal windows will be running in a
-single process, which reduces memory consumption considerably. And there is a
-urxvt extension that allows for mouseless yanking / opening of URLs:
-[urxvt mouseless url yanking](http://www.jukie.net/%7Ebart/blog/20070503013555)
+single process, which reduces memory consumption considerably.
 
 Nice fonts for the console junky:
 
