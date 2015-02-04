@@ -1,4 +1,12 @@
-When [[StumpWM]] starts up, it will load the contents of `~/.stumpwmrc`. Place your hacks there.
+When [[StumpWM]] starts up, it will load the contents of your init file. Place your hacks there.
+
+[[StumpWM]] recognizes these names/locations for its init file, in order:
+* the Unix-traditional `~/.stumpwmrc'. This is the one commonly referenced in documentation;
+* an Emacs-style `~/.stumpwm.d/init.lisp'. Note: this is a new development in the Git codebase as of 2015-02-04;
+* an XDG-style `~/.config/stumpwm/config', for consistency with XDG applications or environments;
+* a system-wide default `/etc/stumpwmrc'.
+
+Only the first init file will be read and used. In each case, the file (and/or its path) must be created.
 
 There are also several hooks you can use to attach your hacks. Read the source or stumpwm.info for details.
 
