@@ -6,7 +6,7 @@ When [[StumpWM]] starts up, it will load the contents of your init file. Place y
 * an XDG-style `~/.config/stumpwm/config', for consistency with XDG applications or environments;
 * a system-wide default `/etc/stumpwmrc'.
 
-Only the first init file will be read and used. In each case, the file (and/or its path) must be created.
+Only the first init file found will be used. In each case, the file (and/or its path) must be created.
 
 There are also several hooks you can use to attach your hacks. Read the source or stumpwm.info for details.
 
