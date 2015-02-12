@@ -1,11 +1,11 @@
 # Using git with StumpWM #
 
-Just git it already
+Just git it already:
 -------------------
 
 Clone the repository:
 
-    $ git clone git@github.com:stumpwm/stumpwm.git
+    $ git clone git://github.com/stumpwm/stumpwm.git
 
 Build StumpWM
 
