@@ -72,3 +72,5 @@ to "emacsclient -c".
 
 If you are using the Firefox extension "ItsAllText", you may also want to set
 its editor to the "es" command -- it seemed to work fine when I did it.
+
+Note: also, there is stumpmacs stumpwm module: [https://gitorious.org/dss-project/stumpmacs/](https://gitorious.org/dss-project/stumpmacs/)
