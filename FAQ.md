@@ -91,6 +91,11 @@ Utilities that can be useful for managing multiple displays include:
 If your running StumpWM within a desktop environment, you can probably use the external monitor application that is native to the desktop environment.
 
 
+## My multi screen setup is broken; instead of having a separate frame on each monitor I have a single frame that spans both of them
+
+Install the `xdpyinfo` utility; it's used to detect the heads - if it's missing StumpWM will assume that there is only one head, hence there will be only one frame instead of multiple frames as you'd expect from multiple monitors.
+
+
 ## How do I make the caps lock key more useful?
 
 You can remap it to be another Ctrl key in a manner similar to the above.
