@@ -37,6 +37,7 @@ Documentation
 
 Customizations
 --------------
+* [[Setting Up a Desktop Environment | Setting-Up-a-Desktop-Environment]]: Making your desktop more comfortable.
 * [[Stump-friendly Tools | StumpFriendlyTools]]: other software that works particularly well with keyboard control and/or StumpWM
 * [[Modules | Modules]]: Programs that augment StumpWM
 * [[Grabbed Pointer | GrabbedPointer]]: Change default "white square" cursor
