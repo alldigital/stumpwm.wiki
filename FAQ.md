@@ -271,16 +271,6 @@ of --eval option (LOAD #P"./make-image.lisp"):
 
 I have both cl-clx-0.7.3 and cl-ppcre-1.2.16.
 
-## I use dwm/ion/wmii, why should I switch to Stumpwm?
-
-
-Well, dwm requires you to edit the source code and recompile, then restart, to
-configure it. Not really my idea of a good time. With StumpWM, you can edit your
-~/.stumpwmrc and evaluate it right then and there with stumpwm-mode.el, send
-commands from your shell of choice using the stumpish command, or press C-t : to
-send lisp commands straight to the lisp running StumpWM. You can completely (or
-slightly, if you prefer) alter its behavior ... while it's running.
-
 ***
 
 I mentioned this question in #stumpwm, it seems someone has had this error about
@@ -290,6 +280,16 @@ there's a mailing list you may wish to ask this question on if you still have a
 problem here: http://lists.nongnu.org/mailman/listinfo/stumpwm-devel
 
 > I'll toy around with SBCL a bit and see what I find. Thanks anyway.
+
+## I use dwm/ion/wmii, why should I switch to Stumpwm?
+
+
+Well, dwm requires you to edit the source code and recompile, then restart, to
+configure it. Not really my idea of a good time. With StumpWM, you can edit your
+~/.stumpwmrc and evaluate it right then and there with stumpwm-mode.el, send
+commands from your shell of choice using the stumpish command, or press C-t : to
+send lisp commands straight to the lisp running StumpWM. You can completely (or
+slightly, if you prefer) alter its behavior ... while it's running.
 
 ##  How do I close a window (read:the equivalent of pressing the x icon in a window manager with borders) in stump?
 
