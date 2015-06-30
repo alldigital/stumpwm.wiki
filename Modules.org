@@ -9,19 +9,19 @@ and moved to [[https://github.com/stumpwm/stumpwm-contrib][stumpwm/stumpwm-contr
 emacs-style =*load-path*=. The other major change is that modules are
 now full =asdf= systems. This has some practical implications.
 
-1. In 0.9.8, the =*contrib-dir*= is set relative to the =asdf=
+1. In 0.9.8, the =*module-dir*= is set relative to the =asdf=
    system's location of =stumpwm=.  Normally this is where the
    stumpwm sources live, but it be different depending on the setup. 
-2. The =*contrib-dir*= is a seed path for building the
+2. The =*module-dir*= is a seed path for building the
    =*load-path*=.  The =*load-path*= is a list of paths that contain
    =asd= files defining =asdf= modules.  
 
-In 0.9.9, =*contrib-dir*= will default to ${HOME}/.stumpwm.d/contrib,
+In 0.9.9, =*module-dir*= will default to ${HOME}/.stumpwm.d/contrib,
 there is already a branch available for testing this:
 =load-module-hacks=. 
 
 Speculating on the future (never a good idea for documentation): in
-1.0.0 and later, =*contrib-dir*= will probably no longer be supported
+1.0.0 and later, =*module-dir*= will probably no longer be supported
 in favor of =*load-path*= and friends.  
 
 To get a copy of all core stumpwm modules:
@@ -29,7 +29,7 @@ To get a copy of all core stumpwm modules:
 git clone https://github.com/stumpwm/stumpwm-contrib.git ~/stumpwm/contrib
 #+END_EXAMPLE
 The default directory is =contrib= in the stumpwm build directory,
-however you can modify this by using =set-contrib-dir=.
+however you can modify this by using =set-module-dir=.
 
 To load one of those modules, insert in your `~/.stumpwmrc' file:
   
