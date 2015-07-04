@@ -54,6 +54,7 @@ Developer Zone
 --------------
 * [[Bugs]]: How to file a bug report
 * [[Suggested improvements | SuggestedImprovements]]
+* [[Debugging reproducible crashing bugs | Debugging-reproducible-crashing-bugs-or-when-crash-StumpWM-is-likely-to-Crash ]]
 
 
 
