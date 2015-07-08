@@ -47,7 +47,7 @@ movement of separating the core project StumpWM from modules. So,
 below there are the ever growing list of modules contributed by the
 community.
  + [[https://github.com/stumpwm/stumpwm-contrib][stumpwm-contrib]] :: Modules that are supported by the core of StumpWM  
- + [[https://gitorious.org/pavol/pavol][pavol]] :: A simple module to control the volume of one PulseAudio's sink
+ + [[https://github.com/diogofsr/pavol][pavol]] :: A simple module to control the volume of one PulseAudio's sink
  + [[https://github.com/joseph-gay/stumpwm-contribs][wicd]] :: Commands for connecting to wireless networks
  + [[https://github.com/jdfight/stumpwm-cmus][stumpwm-cmus]] :: Cmus playback control and browsing integration
 
