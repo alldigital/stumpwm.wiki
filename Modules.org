@@ -50,6 +50,7 @@ community.
  + [[https://github.com/diogofsr/pavol][pavol]] :: A simple module to control the volume of one PulseAudio's sink
  + [[https://github.com/joseph-gay/stumpwm-contribs][wicd]] :: Commands for connecting to wireless networks
  + [[https://github.com/jdfight/stumpwm-cmus][stumpwm-cmus]] :: Cmus playback control and browsing integration
+ + [[https://github.com/mmaul/power]][power]] :: Suspend and hibernate commands
 
 * Restructuring contrib (brainstorming)
 A lot of this has been implemented with the current module system,
