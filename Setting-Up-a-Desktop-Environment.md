@@ -19,3 +19,6 @@ Here's a list of programs that provide functionality you may miss from a more tr
 ### Printer config
 - system-config-printer
 
+### Screensaver/screen lock
+- xscreensaver
+- slock
