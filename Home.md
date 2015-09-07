@@ -35,6 +35,7 @@ Documentation
 * [[Freezes]]: A page discussing debugging techniques if stumpwm
 * [[Enscript Stumpwm code PDF | EnscriptStumpWMCodePDF]]: HowTo dump
   the source to pdf
+* [Emacspeak support](http://tvraman.github.io/emacspeak/blog/stumpwm-setup.html)
 
 Customizations
 --------------
