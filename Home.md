@@ -1,4 +1,4 @@
-[[http://www.kenanb.com/static/img/stumpwm-logo/stumpwm-logo-square.png|width=700px]]
+[[https://stumpwm.github.io/images/stumpwm-logo-stripe.png|width=700px]]
 
 This is a wiki about the [StumpWM](http://www.nongnu.org/stumpwm/) window
 manager for X. Please join us in saying hello to complete customization!
