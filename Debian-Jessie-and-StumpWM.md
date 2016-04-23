@@ -1,5 +1,11 @@
 # Running on Debian Jessie
 
+## Installing via package manager
+
+BEWARE: The Debian Jessie stumpwm package has an [open issue](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=787119) which means that after you install, you will not be able to select StumpWM from the Gnome graphical log in screen.
+
+If you fall foul of this bug, either remove the `NoDisplay=true` line from `/usr/share/xsessions/stumpwm.desktop`, or compile StumpWM.
+
 ## Compiling StumpWM
 
 Although there is a [Debian package](https://packages.debian.org/jessie/stumpwm), I recommend compiling from scratch in order to have the latest and greatest, and to be able to update easily.  This is a matter of preference, of course.
