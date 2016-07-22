@@ -651,3 +651,46 @@ when its last window is destroyed (and recreated on demand).
     (define-key *root-map* (kbd "_") "trash-window")
     (define-key *root-map* (kbd "M-SPC") "trash-show")
 ```
+
+## Fixed window numbers for certain programs ##
+
+The snippet below will ensure that certain window classes always get fixed window numbers, so that `C-t 0` always go to console, `C-t 1` to Emacs and so on.  Customize as you see fit.
+
+```cl
+(defparameter *window-class-renumber*
+  '(
+    ("URxvt" . 0)
+    ("Emacs" . 1)
+    ("Firefox" . 2)
+    ("Anki" . 3)
+    ;; ("XLogo" . 9) ; for testing
+    )
+  "Alist of window classes to be renumbered, and their target numbers.")
+
+(defun renumber-window-by-class (win)
+  "Renumber window if its class matches *window-class-renumber*."
+
+  (let* ((class (window-class win))
+         (target-number (cdr (assoc class *window-class-renumber*
+                                    :test #'string=))))
+
+    (when target-number
+      (let ((other-win (find-if #'(lambda (win)
+                                    (= (window-number win) target-number))
+                                (group-windows (window-group win)))))
+        (if other-win
+            (when (string-not-equal class (window-class other-win))
+              ;; other window, different class; switch numbers
+              (setf (window-number other-win) (window-number win))
+              (setf (window-number win) target-number))
+            ;; if there's already a window of this class, do nothing.
+            ;; just keep the new number for this window.
+
+            ;; else: no other window; target number is free.
+            (setf (window-number win) target-number))
+
+        ;; finally
+        (update-all-mode-lines)))))
+
+(add-hook *new-window-hook* 'renumber-window-by-class)
+```
