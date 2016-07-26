@@ -352,3 +352,7 @@ somewhere upstream of stumpwm.
 StumpWM has a [mailing list](http://mail.nongnu.org/mailman/listinfo/stumpwm-devel) and an IRC
 channel: #stumpwm on irc.freenode.net. Both are pretty helpful.
 
+## How to connect to StumpWM with SLIME ?
+
+[This](http://www.kaashif.co.uk/2015/06/28/hacking-stumpwm-with-common-lisp/index.html) blog post will help you to get started.
+
