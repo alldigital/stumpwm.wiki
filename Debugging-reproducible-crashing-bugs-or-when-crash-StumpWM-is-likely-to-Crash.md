@@ -1,9 +1,10 @@
 When modifying StumpWM is likely to crash StumwpWM or when debugging a reproducible crash bug it is best to use start an Xserver inside of the current one, using Xephyr.
 
 Prerequisites:
+
 1. Xephyr (`apt-get install xserver-xephyr`)
-2. Stumpwm sources (`git clone https://github.com/stumpwm/stumpwm.git`)
-3. Slime and Emacs (instructions here: https://github.com/slime/slime)
+1. Stumpwm sources (`git clone https://github.com/stumpwm/stumpwm.git`)
+1. Slime and Emacs (instructions here: https://github.com/slime/slime)
 
 To do so:
 
