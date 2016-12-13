@@ -36,7 +36,7 @@ Each group contains an ordered list of frames.
 Within a floating group, windows behave more like they do in
 traditional window managers: rather than being arranged into frames,
 they each have their own box, which can be freely resized and
-repositioned, and allowed to overlap. Each window is has a thicker
+repositioned, and allowed to overlap. Each window has a thicker
 border at the top. Left click in this border and drag to move the
 window, or right click and drag to resize it.
 
